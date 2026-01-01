@@ -1,0 +1,17 @@
+{
+  "name": "solar-simulator",
+  "version": "0.1.0",
+  "description": "Application pédagogique de simulation solaire",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

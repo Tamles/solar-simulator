@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulateur Solaire</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Container principal avec les deux vues -->
+    <div class="views-container">
+      <!-- Vue terrienne (gauche sur desktop, haut sur mobile) -->
+      <div class="view-panel earth-panel">
+        <canvas id="earth-view"></canvas>
+      </div>
+
+      <!-- Vue espace (droite sur desktop, bas sur mobile) -->
+      <div class="view-panel space-panel">
+        <canvas id="space-view"></canvas>
+      </div>
+    </div>
+
+    <!-- Contrôles en bas -->
+    <div id="controls" class="controls-panel">
+      <!-- Les contrôles seront créés dynamiquement par Controls.js -->
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
