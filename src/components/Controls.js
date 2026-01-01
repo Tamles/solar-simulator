@@ -79,10 +79,10 @@ export class Controls {
         valueDisplay.textContent = formatValue(value);
       }
 
-      // Pour l'instant, juste un log
-      console.log(`${label}: ${formatValue(value)}`);
-
-      // TODO: Appeler une callback pour mettre à jour les vues
+      // Appeler le callback si défini
+      if (this.changeCallback) {
+        this.changeCallback(this.values);
+      }
     });
 
     controlGroup.appendChild(labelElement);
@@ -118,8 +118,7 @@ export class Controls {
    * Définir un callback pour les changements de valeurs
    */
   onChange(callback) {
-    this.callback = callback;
-    // TODO: Intégrer ce callback dans les event listeners
+    this.changeCallback = callback;
   }
 
   /**
